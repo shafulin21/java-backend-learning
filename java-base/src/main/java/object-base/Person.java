@@ -1,4 +1,3 @@
-package toObject;
 
 public class Person {
     int age;

@@ -1,5 +1,3 @@
-package toObject;
-
 import jdk.jfr.Timestamp;
 
 public class Student {

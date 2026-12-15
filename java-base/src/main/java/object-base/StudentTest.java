@@ -1,6 +1,4 @@
-package toObject;
-
-import toObject.Student;
+import Student;
 
 
 public class StudentTest {
