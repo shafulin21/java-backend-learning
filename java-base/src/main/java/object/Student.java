@@ -1,4 +1,4 @@
-import jdk.jfr.Timestamp;
+package object;
 
 public class Student {
     int number; // 学号

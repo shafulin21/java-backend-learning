@@ -1,3 +1,4 @@
+package object;
 
 public class Person {
     int age;

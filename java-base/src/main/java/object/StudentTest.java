@@ -1,9 +1,9 @@
-import Student;
+package object;
 
 
 public class StudentTest {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Student[] students = new Student[20];
         for (int i = 0; i < students.length; i++) {
             students[i] = new Student();
@@ -12,9 +12,9 @@ public class StudentTest {
             students[i].score = (int) (Math.random() * 101);//[1,100]
         }
 
-        for (int i = 0; i < students.length; i++) {
-            if (students[i].state == 3) {
-                students[i].info();
+        for (Student student : students) {
+            if (student.state == 3) {
+                student.info();
             }
         }
     }
