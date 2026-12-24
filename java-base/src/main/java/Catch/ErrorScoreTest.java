@@ -1,6 +1,5 @@
 package Catch;
 
-import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class ErrorScoreTest {
@@ -13,11 +12,7 @@ public class ErrorScoreTest {
             System.out.println("录入成绩:" + validScore);
         } catch (ErrorScoreException e) {
             e.printStackTrace();
-        } catch (InputMismatchException e) {
-            System.out.println("请输入整数");
-
-        }
-        finally {
+        }finally{
             input.close();
         }
 
@@ -25,7 +20,7 @@ public class ErrorScoreTest {
 
     private static int checkScore(int score) throws ErrorScoreException {
         if (score > 100 || score < 0) {
-            throw new ErrorScoreException("成绩无效:" + score);
+            throw new ErrorScoreException("成绩无效:"+score);
         }
         return score;
     }
